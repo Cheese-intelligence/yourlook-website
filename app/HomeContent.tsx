@@ -1,3 +1,4 @@
+import { ChevronDown } from "lucide-react";
 import BenefitsSection from "./components/BenefitsSection";
 import DeviceDownloadCTA from "./components/DeviceDownloadCTA";
 import H1 from "./components/H1";
@@ -50,6 +51,15 @@ export default function HomeContent() {
             No Subscription required • Feedback welcome
           </p>
         </div>
+
+        {/* Scroll hint: sits in the section's bottom padding, clear of the content */}
+        <a
+          href="#benefits"
+          aria-label="Scroll down to see more"
+          className="scroll-hint absolute bottom-5 left-1/2 z-10 -ml-6 flex size-12 items-center justify-center rounded-full text-zinc-300 hover:text-white transition-colors"
+        >
+          <ChevronDown className="size-8" aria-hidden="true" />
+        </a>
       </section>
 
       {/* [SECTION 2: THE BENEFITS / FEATURES] */}

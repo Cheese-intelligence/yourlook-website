@@ -9,7 +9,7 @@ import StylistsCard from "./StylistsCard";
 
 export default function BenefitsSection() {
   return (
-    <section className="mx-auto max-w-6xl w-full px-5 py-16 space-y-16">
+    <section id="benefits" className="mx-auto max-w-6xl w-full px-5 py-16 space-y-16">
       {/* Overall Section Header */}
       <div className="text-center space-y-3 max-w-2xl mx-auto">
         <H2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">

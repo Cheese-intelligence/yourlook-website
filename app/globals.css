@@ -1,1 +1,35 @@
 @import "tailwindcss";
+
+/* Landing page scroll hint: arrow drifts down while fading in and out */
+@keyframes scroll-hint {
+  0%,
+  100% {
+    transform: translateY(-4px);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(6px);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.scroll-hint) {
+    scroll-behavior: smooth;
+  }
+
+  .scroll-hint {
+    animation: scroll-hint 1.8s ease-in-out infinite;
+  }
+}
+
+/* Short desktop windows: the hero is taller than the screen, so keep the arrow
+   on the first screen, in the corner where it doesn't cover the QR card */
+@media (min-width: 40rem) and (max-height: 799px) {
+  .scroll-hint {
+    top: calc(100svh - 4.25rem);
+    right: 2rem;
+    bottom: auto;
+    left: auto;
+  }
+}
